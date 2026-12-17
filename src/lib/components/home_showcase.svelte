@@ -2,7 +2,7 @@
 </script>
 
 <div class="showcase">
-    <video src="/toyboxers/trailer.mp4" autoplay muted loop playsinline></video>
+    <video src="/toyboxers/trailer.webm" autoplay muted loop playsinline></video>
 
     <div class="reveal fade-only dimmer"></div>
 

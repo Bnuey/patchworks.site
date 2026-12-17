@@ -9,7 +9,10 @@ export default defineConfig({
 				pages: 'build',
 				assets: 'build',
 				fallback: '404.html'
-			})
+			}),
+			prerender: {
+				handleHttpError: 'warn'
+			}
 		})
 	]
 });
